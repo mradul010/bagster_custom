@@ -45,6 +45,7 @@
    "default": "1",
    "fieldname": "qty",
    "fieldtype": "Float",
+   "precision": "4",
    "label": "Qty",
    "reqd": 1
   },
@@ -66,6 +67,7 @@
    "default": "1",
    "fieldname": "conversion_factor",
    "fieldtype": "Float",
+   "precision": "4",
    "label": "Conversion",
    "read_only": 1
   },
@@ -73,30 +75,31 @@
    "columns": 1,
    "fieldname": "custom_length_inch",
    "fieldtype": "Float",
+   "precision": "4",
    "in_list_view": 1,
-   "label": "Length",
-   "length": 1
+   "label": "Length"
   },
   {
    "columns": 1,
    "fieldname": "custom_breadth_inch",
    "fieldtype": "Float",
+   "precision": "4",
    "in_list_view": 1,
-   "label": "Breadth",
-   "length": 1
+   "label": "Breadth"
   },
   {
    "columns": 1,
    "fieldname": "custom_no_of_qty",
    "fieldtype": "Float",
+   "precision": "4",
    "in_list_view": 1,
-   "label": "No Qty",
-   "length": 1
+   "label": "No Qty"
   },
   {
    "columns": 1,
    "fieldname": "custom_width",
    "fieldtype": "Float",
+   "precision": "4",
    "in_list_view": 1,
    "label": "Width"
   },
@@ -111,6 +114,7 @@
    "columns": 1,
    "fieldname": "custom_areasq_inch",
    "fieldtype": "Float",
+   "precision": "4",
    "in_list_view": 1,
    "label": "Area",
    "read_only": 1
@@ -119,6 +123,7 @@
    "columns": 1,
    "fieldname": "custom_consumption",
    "fieldtype": "Float",
+   "precision": "4",
    "in_list_view": 1,
    "label": "Consumption",
    "read_only": 1
@@ -135,6 +140,7 @@
    "columns": 1,
    "fieldname": "custom_waste_",
    "fieldtype": "Float",
+   "precision": "2",
    "in_list_view": 1,
    "label": "Waste %"
   },
@@ -142,6 +148,7 @@
    "columns": 1,
    "fieldname": "custom_final_consumption",
    "fieldtype": "Float",
+   "precision": "4",
    "in_list_view": 1,
    "label": "Final Cons.",
    "read_only": 1
