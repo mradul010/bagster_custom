@@ -5,6 +5,10 @@ app_description = "Bagster Custom app by Vigisolvo Private Limited"
 app_email = "mradulmishra010@gmail.com"
 app_license = "mit"
 
+
+# doctype_js = {
+#     "BOM Designer": "public/js/bom_designer.js"
+# }
 # Apps
 # ------------------
 

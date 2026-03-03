@@ -1,0 +1,75 @@
+{
+ "actions": [],
+ "autoname": "hash",
+ "creation": "2026-01-28 16:54:30.502392",
+ "custom": 1,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "bom_designer_item_section",
+  "item",
+  "bom_designer_item",
+  "section_break_btqc",
+  "material_summary"
+ ],
+ "fields": [
+  {
+   "fieldname": "bom_designer_item_section",
+   "fieldtype": "Section Break",
+   "label": "BOM Designer Item"
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Item",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "bom_designer_item",
+   "fieldtype": "Table",
+   "label": "BOM Designer Item",
+   "options": "BOM Designer Item"
+  },
+  {
+   "fieldname": "section_break_btqc",
+   "fieldtype": "Section Break",
+   "label": "BOM Material Summary"
+  },
+  {
+   "fieldname": "material_summary",
+   "fieldtype": "Table",
+   "label": "BOM Material Summary",
+   "options": "BOM Material Summary"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-24 11:54:50.406877",
+ "modified_by": "Administrator",
+ "module": "Bagster Custom",
+ "name": "BOM Designer",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
